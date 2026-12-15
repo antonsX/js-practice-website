@@ -65,6 +65,7 @@ function getMovies() {
     }
 
     const movies = defaultMovies.map(movie => ({ ...movie }));
+
     localStorage.setItem("movies", JSON.stringify(movies));
 
     return movies;
@@ -75,9 +76,14 @@ function saveMovies(movies) {
 }
 
 function getYourMovies() {
-    return JSON.parse(localStorage.getItem("yourMovies") || "[]");
+    return JSON.parse(
+        localStorage.getItem("yourMovies") || "[]"
+    );
 }
 
 function saveYourMovies(movies) {
-    localStorage.setItem("yourMovies", JSON.stringify(movies));
+    localStorage.setItem(
+        "yourMovies",
+        JSON.stringify(movies)
+    );
 }

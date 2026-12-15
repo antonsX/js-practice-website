@@ -1,47 +1,49 @@
 .profile-content {
-  display: flex;
-  align-items: center;
-  justify-content: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 
-  gap: 40px;
-  margin-bottom: 35px;
+    gap: 40px;
+    margin-bottom: 35px;
 }
 
 .avatar {
-  width: 150px;
-  height: 150px;
+    width: 150px;
+    height: 150px;
 
-  background: #eeeeee;
-  border-radius: 50%;
+    background: #eeeeee;
+    border-radius: 50%;
 
-  display: flex;
-  justify-content: center;
-  align-items: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 
-  font-size: 75px;
+    font-size: 75px;
 }
 
 .profile-info {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
 }
 
 .profile-info p {
-  font-size: 16px;
-  overflow-wrap: anywhere;
+    font-size: 16px;
+    overflow-wrap: anywhere;
 }
 
 .profile-actions {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 20px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
 }
 
 @media (max-width: 600px) {
-  .profile-content {
-    flex-direction: column;
-    text-align: center;
-  }
+
+    .profile-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
 }

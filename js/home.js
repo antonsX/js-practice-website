@@ -17,7 +17,9 @@ function displayMovies() {
             <td>$${movie.price.toFixed(2)}</td>
 
             <td>
-                ${movie.stock > 0 ? "✅" : "❌"}
+                <span class="${movie.stock > 0 ? "available" : "unavailable"}">
+                    ${movie.stock > 0 ? "✓" : "✕"}
+                </span>
             </td>
 
             <td>
@@ -47,7 +49,7 @@ function rentMovie(id) {
         return movie.id === id;
     });
 
-    if (movie.stock <= 0) {
+    if (!movie || movie.stock <= 0) {
         return;
     }
 
@@ -70,4 +72,5 @@ function rentMovie(id) {
     displayMovies();
 }
 
+// Initial display
 displayMovies();
