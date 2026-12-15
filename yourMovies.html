@@ -1,94 +1,68 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Your Movies | Movie Rental</title>
 
-    <link
-      href="https://fonts.googleapis.com/css?family=Inter"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css?family=Inter"
+          rel="stylesheet">
 
-    <link rel="stylesheet" href="css/global.css" />
-    <link rel="stylesheet" href="css/yourMovies.css" />
-  </head>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/yourMovies.css">
 
-  <body>
+    <script src="js/yourMovies.js" defer></script>
+</head>
+
+<body>
+
     <header>
-      <h1 class="logo">Movie Rental</h1>
+        <h1 class="logo">Movie Rental</h1>
     </header>
 
     <main class="container">
-      <nav class="navbar">
-        <a href="home.html">Home</a>
-        <a href="yourMovies.html" class="active">Your Movies</a>
-        <a href="profile.html">Profile</a>
-      </nav>
 
-      <section class="card">
-        <h2 class="page-title">Your Movies</h2>
+        <nav class="navbar">
+            <a href="home.html">Home</a>
+            <a href="yourMovies.html" class="active">Your Movies</a>
+            <a href="profile.html">Profile</a>
+        </nav>
 
-        <div class="table-wrapper">
-          <table class="rented-table">
-            <thead>
-              <tr>
-                <th>Name</th>
-                <th>Genre</th>
-                <th>Time</th>
-                <th>Price</th>
-                <th>Action</th>
-              </tr>
-            </thead>
+        <section class="card">
 
-            <tbody>
-              <tr>
-                <td>Batman</td>
-                <td>Action</td>
+            <h2 class="page-title">Your Movies</h2>
 
-                <td>
-                  <div class="time-control">
-                    <button aria-label="Decrease time">−</button>
-                    <span>12h</span>
-                    <button aria-label="Increase time">+</button>
-                  </div>
-                </td>
+            <div class="table-wrapper">
 
-                <td>$4.55</td>
+                <table class="rented-table">
 
-                <td>
-                  <button class="btn btn-red">Remove</button>
-                </td>
-              </tr>
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Genre</th>
+                            <th>Time</th>
+                            <th>Price</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
 
-              <tr>
-                <td>Interstellar</td>
-                <td>Sci-Fi</td>
+                    <!-- Rented movies will appear here -->
+                    <tbody id="rentedMovieList"></tbody>
 
-                <td>
-                  <div class="time-control">
-                    <button aria-label="Decrease time">−</button>
-                    <span>12h</span>
-                    <button aria-label="Increase time">+</button>
-                  </div>
-                </td>
+                </table>
 
-                <td>$5.99</td>
+            </div>
 
-                <td>
-                  <button class="btn btn-red">Remove</button>
-                </td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
+        </section>
+
     </main>
 
     <footer>
-      <p>Made by: Antons Mavrenkovs</p>
-      <p>2026</p>
+        <p>Made by: Antons Mavrenkovs</p>
+        <p>2026</p>
     </footer>
-  </body>
+
+</body>
 </html>
