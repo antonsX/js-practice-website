@@ -1,0 +1,55 @@
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.movies-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 12px;
+}
+
+.movies-table th {
+  text-align: left;
+  padding: 12px;
+  font-size: 14px;
+}
+
+.movies-table td {
+  padding: 15px 12px;
+  background: #f1f1f1;
+}
+
+.movies-table tbody tr td:first-child {
+  border-radius: 12px 0 0 12px;
+}
+
+.movies-table tbody tr td:last-child {
+  border-radius: 0 12px 12px 0;
+}
+
+.movies-table tbody tr:hover td {
+  background: #e7e7e7;
+}
+
+.available,
+.unavailable {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 26px;
+  height: 26px;
+
+  border-radius: 50%;
+  color: white;
+  font-weight: bold;
+}
+
+.available {
+  background: #28b77b;
+}
+
+.unavailable {
+  background: #e74c3c;
+}
